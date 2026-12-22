@@ -1,8 +1,29 @@
 week 1 session A
-Takeaway
-points which we have stolen from instructor
+Takeaway:
+1. Defense in depth
+2. Attack stages ( Recon, Initial Access,  Persistence, Privilege escalation, Lateral Movement, Exfiltration/Destory )
+3. Threat Actor type and their motivation
+4. Assets, Threat, Vulnerability, Risk
+5. CIA
+6. Never change anything without system owner permission
+7. Risk = Likehood x Impact ( Each risk has severity from low to high or crtitical points from 1 to 3 or 4 , each likelhood has  Unlikely - 1 score, Possible - 2 score, Likely - 3 score) . Impact can be money loose, data lose, service downtime and so on  ( this one also you can divide into 3 or level from low to high or critical . Example if server down from 1 minute to 1 hour it is low, if server is down from 1 hour till 4 hour it is medium and so on) . Learn this one very deep . It is important .
+8. Risk can be go in a four way Reduce, Avoid, Transfer, Accept
+9. Risk register should be during each implementation of the project .
+
 
 Homework:
 
 
 week 1 session B
+Takeaway:
+1. Virtualization: Host, Hypervisor, VM (Guest).
+2. DC layers: Windows Server, Services, Forest.
+3. Version control,Github.
+4. Snapshot
+
+
+Homework:
+1. Finish Windows machine ( Not DC ) installation and config +
+2. Finish Linux server setup and config +
+3. Finish Windows Server Setup and config DC - 
+4. Risk list: After several unsuccessful attempts to create DC01, the visibility check returns an error.
