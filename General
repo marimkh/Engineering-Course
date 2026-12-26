@@ -36,21 +36,14 @@ As a workaround, the UPN format (username@corp.lab) or the On-Screen Keyboard ca
 week 2 session A
 
 Takeaway:
-
-
-
-
-
-
+1.Frameworks and CIS Benchmarks
+2.The 6 core NIST CSF functions
+3.The 3 types of security controls
+4.Attack stages
 
 
 
 Homework:
-
-DC01 — CIS 4.4 / 4.7 / 5.2 / 7.3: Firewall enabled (Block inbound / Allow outbound), Guest disabled (Administrator enabled), password policy min length 14, history 24, max age 60 days (gpupdate /force), wuauserv set to Automatic (Running).
-WinClient — CIS 4.5: Domain, Private, and Public firewall profiles set to Enabled: True, Block inbound, Allow outbound.
-WinClient — CIS 4.7: Local Guest and Administrator accounts disabled (False).
-WinClient — CIS 10.1: Microsoft Defender active (AntivirusEnabled, RealTimeProtectionEnabled, AntispywareEnabled — True).
 
 1.Linux Server (linuxsrv) — Firewall-ի (UFW) կարգավորում.
 Սկզբում firewall-ն անջատված էր (inactive)։ Այնուհետև արգելափակվել են բոլոր մուտքային կապերը (deny incoming), թույլատրվել են ելքայինները (allow outgoing), 
@@ -68,6 +61,9 @@ wuauserv ծառայության գործարկման տիպը Manual-ից փոխ
 (CIS 4.5, 4.7)Firewall-ի կարգավորումներին զուգահեռ ստուգվել են Guest և Administrator հաշիվները՝ երկուսն էլ անջատված են (False)։  photo_2_2026-12-26_18-23-33.jpg
 (CIS 4.5, 4.7, 10.1)Հաստատվել են firewall-ի ու հաշիվների կարգավորումները, իսկ Microsoft Defender-ի հիմնական պաշտպանությունները ակտիվ են (True)։  photo_3_2026-12-26_18-23-33.jpg
 
+Note:
+Բենչմարքից չեմ կարողանում օգտվել դեռ (քայլերը գտնելն ինձ համար դեռ դժվար էր), ուստի հրամաններն ու քայլերը կատարել եմ AI-ի օգնությամբ։ 
+Հաջորդ լաբորատոր աշխատանքներում նպատակ ունեմ ավելի խորը ուսումնասիրել և անմիջապես պաշտոնական բենչմարքներից օգտվել։
 
 
 
