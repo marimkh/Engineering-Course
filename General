@@ -26,6 +26,8 @@ Homework:
 1. Finish Windows machine ( Not DC ) installation and config +
 2. Finish Linux server setup and config +
 3. Finish Windows Server Setup and config DC + ( but it worked out with 1 CPU)
+Note: On the VirtualBox Windows login screen, the backslash (\) key did not register properly when typing CORP\usernamedue to VM keyboard layout mapping. 
+As a workaround, the UPN format (username@corp.lab) or the On-Screen Keyboard can be used.
 
 
 
@@ -44,6 +46,15 @@ Takeaway:
 
 
 Homework:
+
+DC01 — CIS 4.4 / 4.7 / 5.2 / 7.3: Firewall enabled (Block inbound / Allow outbound), Guest disabled (Administrator enabled), password policy min length 14, history 24, max age 60 days (gpupdate /force), wuauserv set to Automatic (Running).
+
+WinClient — CIS 4.5: Domain, Private, and Public firewall profiles set to Enabled: True, Block inbound, Allow outbound.
+
+WinClient — CIS 4.7: Local Guest and Administrator accounts disabled (False).
+
+WinClient — CIS 10.1: Microsoft Defender active (AntivirusEnabled, RealTimeProtectionEnabled, AntispywareEnabled — True).
+
 
 
 
