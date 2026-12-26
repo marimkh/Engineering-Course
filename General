@@ -64,9 +64,9 @@ WinClient — CIS 10.1: Microsoft Defender active (AntivirusEnabled, RealTimePro
 wuauserv ծառայության գործարկման տիպը Manual-ից փոխվել է Automatic-ի՝ մնալով Running կարգավիճակում։ photo_2026-12-26_18-23-17.jpg
 
 3. Widnows workstation 
-Բոլոր երեք պրոֆիլները (Domain, Private, Public) միացված են, մուտքային կապերը արգելափակված են (Block), ելքայինները՝ թույլատրված (Allow)։  
-(CIS 4.5, 4.7)Firewall-ի կարգավորումներին զուգահեռ ստուգվել են Guest և Administrator հաշիվները՝ երկուսն էլ անջատված են (False)։  
-(CIS 4.5, 4.7, 10.1)Հաստատվել են firewall-ի ու հաշիվների կարգավորումները, իսկ Microsoft Defender-ի հիմնական պաշտպանությունները ակտիվ են (True)։   
+Բոլոր երեք պրոֆիլները (Domain, Private, Public) միացված են, մուտքային կապերը արգելափակված են (Block), ելքայինները՝ թույլատրված (Allow)։  photo_1_2026-12-26_18-23-33.jpg
+(CIS 4.5, 4.7)Firewall-ի կարգավորումներին զուգահեռ ստուգվել են Guest և Administrator հաշիվները՝ երկուսն էլ անջատված են (False)։  photo_2_2026-12-26_18-23-33.jpg
+(CIS 4.5, 4.7, 10.1)Հաստատվել են firewall-ի ու հաշիվների կարգավորումները, իսկ Microsoft Defender-ի հիմնական պաշտպանությունները ակտիվ են (True)։  photo_3_2026-12-26_18-23-33.jpg
 
 
 
