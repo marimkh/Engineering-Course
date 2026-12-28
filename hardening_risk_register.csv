@@ -1,0 +1,6 @@
+﻿"Risk description","Control type (CIS)","Has the test failed (TRUE OR FALSE)","Risk Resolvment Direction","Evidence of the output"
+"Inbound traffic could expose unnecessary ports; mitigation: keep Domain/Private/Public firewall profiles enabled with DefaultInboundAction=Block","CIS 4.4","FALSE","Reduce","Domain: Enabled=True, Inbound=Block | Private: Enabled=True, Inbound=Block | Public: Enabled=True, Inbound=Block"
+"Anonymous access via Guest account; mitigation: disable Guest account and monitor privileged accounts","CIS 4.7","FALSE","Reduce","Guest Enabled=False"
+"Weak domain passwords susceptible to brute force; mitigation: enforce length >= 12, complexity, history, and rotation via GPO","CIS 5.2","FALSE","Reduce","MinLength=14, Complexity=True, History=24, MaxAge=60d"
+"Missing security patches due to stopped/manual update service; mitigation: set wuauserv to Automatic","CIS 7.3","FALSE","Reduce","wuauserv Status=Running, StartType=Automatic"
+"Malware execution risk; mitigation: keep Microsoft Defender antivirus and real-time protection active","CIS 10.1","FALSE","Reduce","AntivirusEnabled=True, RealTimeProtectionEnabled=True"

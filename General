@@ -66,5 +66,16 @@ Note:
 Հաջորդ լաբորատոր աշխատանքներում նպատակ ունեմ ավելի խորը ուսումնասիրել և անմիջապես պաշտոնական բենչմարքներից օգտվել։
 
 
+week 2 session B
+
+Takeaway:
+1. Managing Git via SSH directly from the terminal is much cleaner and closer to how real engineering workflows work.
+2.AI tools are useful, but without proper controls they easily become a blind spot (shadow AI and firewall single points of failure).
+3.Hardening is more than flipping one setting — it connects frameworks, OS internals (userspace vs. kernel), scripts/cmdlets, and execution policies into one flow.
+
+Homework:
+- generate_risk_register.ps1
+- hardening_risk_register.csv
+
 
 
